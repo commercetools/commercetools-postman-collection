@@ -1227,7 +1227,7 @@
                                             "query": [
                                             ]
                                         },
-                                        "description": "Creates an Import Request for Discount Codes.",
+                                        "description": "Creates an Import Request for Discount Codes.\n\nImport with the `manage_discount_codes:{projectKey}:{storeKey}` scope to [store-scope the Discount Code](\/import-export\/hosts-and-authorization#store-scoped-discount-code-imports).\n",
                                         "body": {
                                             "mode": "raw",
                                             "raw": "{\n  \"type\" : \"discount-code\",\n  \"resources\" : [ {\n    \"key\" : \"discountCodeKey\",\n    \"code\" : \"Save10\",\n    \"name\" : {\n      \"en\" : \"Save10\"\n    },\n    \"cartDiscounts\" : [ {\n      \"typeId\" : \"cart-discount\",\n      \"key\" : \"cartDiscountKey\"\n    } ],\n    \"isActive\" : false,\n    \"groups\" : [ ]\n  } ]\n}"
